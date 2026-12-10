@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icon.png" alt="Simple Music Studio" width="128" />
+</p>
+
 # Simple Music Studio
 
 A simple digital audio workstation (DAW) application built in TypeScript and wrapped in Electron, using Google's Antigravity.
